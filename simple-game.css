@@ -1,0 +1,30 @@
+body{
+    font-family: sans-serif;
+    text-align: center;
+    font-size: 30px;
+    height: 100vh;
+    color: #ffffff;
+    background-color: rgb(36, 36, 36)
+}
+.m{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 200px;
+}
+.btn{
+    padding: 10px 15px;
+    font-size: 18px;
+    background: crimson;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.square {
+    color: aqua;
+    position: absolute;
+    
+}
